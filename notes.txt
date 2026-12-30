@@ -1,0 +1,2 @@
+The vector extension is what gives POSTGRESQL the ability to search and strore embeddings, and
+VECTOR(3072) is the size of embedding is the size of chossen size for gemini model produces 
