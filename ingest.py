@@ -7,10 +7,10 @@ load_dotenv()
 client = genai.Client(api_key= os.getenv("GEMINI_API_KEY"))
 
 DB_CONFIG = {
-    "dbname" : "sql_practice", 
-    "user" : "macbook_user",
-    "host" : "localhost",
-    "port" : "5432",
+    "dbname": os.getenv("DB_NAME"),
+    "user": os.getenv("DB_USER"),
+    "host": os.getenv("DB_HOST"),
+    "port": os.getenv("DB_PORT"),
 }
 
 raw_text = """
